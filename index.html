@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#fffaf0">
-  <title>一起好奇 Curious Together｜國際學習社群</title>
+  <title>一起玩 Curious Together｜國際學習社群</title>
   <style>
     :root {
       --ink: #17382a;
@@ -48,7 +48,7 @@
       border: 0; border-radius: 999px; padding: 12px 19px; background: var(--green-dark);
       color: white; font-size: 13px; font-weight: 750; transition: transform .2s, box-shadow .2s, background .2s;
     }
-    .button:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(23, 77, 50, .22); background: #103d28; }
+    .button:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(23, 77, 50, .22); background: #0f5d9c; }
     .button.light { background: white; color: var(--ink); }
     .button.light:hover { background: var(--green); }
     .menu-button { display: none; border: 0; background: transparent; font-size: 22px; color: var(--ink); }
@@ -104,12 +104,12 @@
     .f-three { left: 0; bottom: 45px; transform: rotate(3deg); }
     .f-four { right: 13px; bottom: 25px; transform: rotate(-4deg); }
     .floating small { display: block; color: var(--muted); font-size: 9px; font-weight: 600; margin-top: 2px; }
-    .stats { position: absolute; z-index: 2; right: 0; bottom: 0; display: flex; gap: 25px; color: #61736b; font-size: 12px; }
+    .stats { position: absolute; z-index: 2; right: 0; bottom: 0; display: flex; gap: 25px; color: #61736b; font-size: 10px; }
     .stats strong { display: block; color: var(--ink); font-size: 15px; }
 
     .section { padding: 74px 0 0; }
     .section-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 25px; }
-    .kicker { margin: 0 0 8px; color: #a87920; font-size: 12px; font-weight: 850; letter-spacing: 1.8px; text-transform: uppercase; }
+    .kicker { margin: 0 0 8px; color: #a87920; font-size: 10px; font-weight: 850; letter-spacing: 1.8px; text-transform: uppercase; }
     h2 { margin: 0; font-size: 30px; letter-spacing: -1px; }
     .section-sub { margin: 8px 0 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
     .text-link { padding: 0 0 4px; border: 0; border-bottom: 1px solid #9cad92; background: transparent; color: var(--green-dark); font-size: 12px; font-weight: 800; }
@@ -120,7 +120,7 @@
     }
     .promise-icon { width: 39px; height: 39px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 13px; background: #f7edcf; font-size: 19px; }
     .promise b { display: block; font-size: 12px; }
-    .promise small { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+    .promise small { display: block; margin-top: 4px; color: var(--muted); font-size: 10px; line-height: 1.5; }
 
     .filters { display: flex; align-items: center; gap: 8px; margin: 23px 0 18px; overflow-x: auto; padding-bottom: 3px; }
     .filter {
@@ -173,13 +173,13 @@
 
     .modal-backdrop { position: fixed; inset: 0; z-index: 20; display: none; place-items: center; padding: 18px; background: rgba(19, 34, 30, .52); }
     .modal-backdrop.open { display: grid; }
-    .modal { width: min(512px, 100%); overflow: hidden; border-radius: 23px; background: white; box-shadow: 0 24px 80px rgba(0,0,0,.22); }
+    .modal { width: min(510px, 100%); overflow: hidden; border-radius: 23px; background: white; box-shadow: 0 24px 80px rgba(0,0,0,.22); }
     .modal-head { display: flex; justify-content: space-between; align-items: flex-start; padding: 23px 25px 18px; border-bottom: 1px solid var(--line); }
     .modal-head h2 { font-size: 19px; }
     .modal-head p { margin: 6px 0 0; color: var(--muted); font-size: 12px; }
     .close { border: 0; background: transparent; color: #78857f; font-size: 22px; }
     .chat-messages { display: flex; flex-direction: column; gap: 13px; min-height: 180px; max-height: 300px; overflow-y: auto; padding: 20px 25px; background: #fffaf3; }
-    .message { max-width: 82%; padding: 12px 13px; border-radius: 4px 15px 15px 15px; background: #edf3e6; font-size: 12px; line-height: 1.6; }
+    .message { max-width: 82%; padding: 10px 13px; border-radius: 4px 15px 15px 15px; background: #edf3e6; font-size: 12px; line-height: 1.6; }
     .message.mine { align-self: flex-end; border-radius: 15px 4px 15px 15px; background: #f8ded8; }
     .message small { display: block; margin-bottom: 3px; color: #687871; font-size: 12px; font-weight: 800; }
     .chat-form { display: flex; gap: 9px; padding: 16px 20px 20px; }
@@ -187,7 +187,7 @@
     .chat-form input:focus { border-color: #c83e3e; box-shadow: 0 0 0 3px #fdebea; }
     .chat-form button { padding: 0 17px; }
     .toast { position: fixed; z-index: 30; right: 22px; bottom: 22px; max-width: calc(100% - 44px); padding: 13px 18px; border-radius: 13px; background: #213f34; color: white; font-size: 12px; box-shadow: var(--shadow); animation: rise .25s ease-out; }
-    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
     @media (max-width: 900px) {
       .hero { padding: 48px 40px; grid-template-columns: 1.1fr .9fr; }
       .scene { transform: scale(.88); }
@@ -201,7 +201,7 @@
       .topbar { height: 68px; }
       nav, .login { display: none; }
       .menu-button { display: block; }
-      .nav-actions .button { padding: 12px 14px; font-size: 12px; }
+      .nav-actions .button { padding: 10px 14px; font-size: 12px; }
       .hero { min-height: auto; grid-template-columns: 1fr; gap: 0; margin-top: 17px; padding: 32px 24px 22px; border-radius: 23px; }
       h1 { margin-top: 17px; font-size: 42px; letter-spacing: -2px; }
       .hero-copy { font-size: 13px; }
@@ -212,7 +212,7 @@
       .orbit { width: 280px; height: 280px; }
       .planet { width: 178px; height: 178px; }
       .f-one { left: -3px; }
-      .f-two { right: -12px; }
+      .f-two { right: -10px; }
       .f-three { left: -7px; bottom: 33px; }
       .f-four { right: -4px; bottom: 15px; }
       .stats { right: auto; left: 50%; bottom: -5px; transform: translateX(-50%); width: max-content; }
@@ -227,8 +227,8 @@
       .room { min-height: 250px; }
       .how { grid-template-columns: 1fr; gap: 15px; margin-top: 55px; padding: 27px 22px; }
       .steps { gap: 7px; }
-      .step { padding: 13px 12px; }
-      .step h3 { font-size: 12px; }
+      .step { padding: 13px 10px; }
+      .step h3 { font-size: 10px; }
       .step p { font-size: 9px; }
       .bottom-cta { align-items: flex-start; flex-direction: column; margin: 52px 0 35px; padding: 27px 23px; }
       .bottom-cta h2 { font-size: 21px; }
@@ -243,9 +243,9 @@
 </head>
 <body>
   <header class="wrap topbar">
-    <a class="brand" href="#" aria-label="一起好奇首頁">
+    <a class="brand" href="#" aria-label="一起玩首頁">
       <span class="brand-mark">✳</span>
-      <span>一起好奇<small>CURIOUS TOGETHER</small></span>
+      <span>一起玩<small>CURIOUS TOGETHER</small></span>
     </a>
     <nav aria-label="主要導覽">
       <a href="#rooms">探索交流圈</a>
@@ -368,7 +368,7 @@
   </main>
 
   <footer class="wrap">
-    <span>© 2025 一起好奇 Curious Together</span>
+    <span>© 2025 一起玩 Curious Together</span>
     <div><a href="#promise">社群守則</a><a href="#promise">安全與隱私</a><a href="mailto:hello@curioustogether.example">聯絡我們</a></div>
   </footer>
 
